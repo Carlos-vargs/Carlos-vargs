@@ -1,0 +1,28 @@
+{
+  "title": "Hi, I'm Carlos",
+  "tagline": "Software Engineer from Nicaragua",
+  "companion": "Kasam",
+  "art": "kasam.json",
+  "utcOffset": -6,
+  "hideLanguages": ["HTML", "CSS", "SCSS", "Blade"],
+  "ai": [
+    { "icon": "claude-color", "label": "Claude" },
+    { "icon": "openai", "label": "OpenAI" },
+    { "icon": "githubcopilot", "label": "Copilot" },
+    { "icon": "mcp", "label": "MCP" }
+  ],
+  "stack": [
+    { "icon": "typescript", "label": "TypeScript" },
+    { "icon": "javascript", "label": "JavaScript" },
+    { "icon": "react", "label": "React" },
+    { "icon": "nextjs", "label": "Next.js" },
+    { "icon": "vuejs", "label": "Vue" },
+    { "icon": "tailwindcss", "label": "Tailwind" },
+    { "icon": "php", "label": "PHP" },
+    { "icon": "laravel", "label": "Laravel" },
+    { "icon": "python", "label": "Python" },
+    { "icon": "supabase", "label": "Supabase" },
+    { "icon": "mysql", "label": "MySQL" },
+    { "icon": "docker", "label": "Docker" }
+  ]
+}
