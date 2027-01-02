@@ -2,9 +2,9 @@ name: Pixel profile
 
 on:
   schedule:
-    # The header changes at 06:00 and 18:00 in UTC-6. GitHub may delay or skip a
-    # scheduled run, so each change gets four tries: :07 and :37 of the next two hours.
-    - cron: "7,37 0,1,12,13 * * *"
+    # The header changes at 06:00 and 18:00 in UTC-6 (12:00 and 00:00 UTC).
+    # GitHub may delay a scheduled run, so try each boundary at :07 and :37.
+    - cron: "7,37 0,12 * * *"
   workflow_dispatch:
   push:
     branches:
